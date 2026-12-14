@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>靖品精品_靖品精品严选商城_品质好物合集</title>
+<meta name="description" content="靖品精品是专注严选的好物合集品牌，汇聚家居、数码、服饰与食品精品，坚持品控溯源与售后无忧，为品质生活提供可信赖的靖品精品严选商城服务。">
+<meta name="keywords" content="靖品精品,靖品精品严选商城,品质好物合集,精品零售">
+<meta property="og:title" content="靖品精品_靖品精品严选商城_品质好物合集">
+<meta property="og:description" content="靖品精品专注严选好物，覆盖家居、数码、服饰与食品四大品类，坚持一件一检与溯源售后。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#0f4c4a;
+  --brand-3:#2f9e8f;
+  --accent:#c8862a;
+  --ink:#17211f;
+  --ink-2:#3c4b48;
+  --line:#d7e2df;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(15,76,74,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:8px;z-index:99}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.06em;color:var(--brand-2);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7em;height:.7em;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),var(--accent))}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f2f0;color:var(--brand-2)}
+.nav a:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(120% 120% at 85% 10%,rgba(47,158,143,.85),transparent 60%),
+    linear-gradient(135deg,#0f4c4a,#17403f 55%,#1f6f6b);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(closest-side,rgba(200,134,42,.35),transparent);
+  pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:#ffd79a}
+.hero p{color:#d7ebe7;font-size:clamp(.98rem,1.6vw,1.08rem)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+  font-size:.98rem
+}
+.btn:focus-visible{outline:2px solid #ffd79a;outline-offset:3px}
+.btn-primary{background:linear-gradient(135deg,#ffb648,#c8862a);color:#2a1a00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px)
+}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-card li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:#eaf6f4}
+.hero-card b{color:#ffd79a}
+.badge-num{font-weight:800;color:#ffd79a;font-size:1.15rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff}
+.stat span{font-size:.85rem;color:#cbe6e1}
+/* sections */
+section{padding:clamp(2.2rem,5.4vw,3.8rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* filters */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;background:transparent;flex:1;font-size:.95rem;padding:.4rem 0;color:var(--ink);outline:none;font-family:inherit}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(47,158,143,.18)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:.2s
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+/* product grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8d3}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e8f2f0}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.price{color:var(--brand-2);font-weight:700}
+.price small{color:var(--ink-2);font-weight:400;font-size:.78rem}
+.actions{display:flex;gap:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .6rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.mini[aria-pressed="true"]{background:#e8f2f0;border-color:var(--brand-3);color:var(--brand-2);font-weight:600}
+.mini:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.empty{grid-column:1/-1;text-align:center;padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff}
+/* quality pillars */
+.pillars{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.22s}
+.pillar:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.pillar .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f2f0,#cfe6e1);color:var(--brand-2);font-weight:800;margin-bottom:.7rem
+}
+.pillar p{font-size:.92rem;margin:0}
+/* process */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);border-radius:12px;padding:1.1rem}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step h3::before{counter-increment:s;content:"0" counter(s) " · ";color:var(--brand);}
+.step p{font-size:.9rem;margin:0}
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.quote{border-left:3px solid var(--accent);padding-left:1rem;color:var(--ink);font-style:normal;font-weight:500}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem}
+details[open]{border-color:var(--brand-3);box-shadow:0 4px 16px rgba(47,158,143,.10)}
+summary{cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;outline:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px;border-radius:8px}
+details p{font-size:.92rem;margin:.2rem 0 1rem}
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#0f4c4a,#1f6f6b);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.2rem;grid-template-columns:1.1fr .9fr;align-items:center
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#cbe6e1;margin:0}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;min-width:160px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;font-family:inherit
+}
+.cta input::placeholder{color:#bfe0da}
+.cta input:focus-visible{outline:2px solid #ffd79a;outline-offset:2px}
+.cta-note{font-size:.82rem;color:#a9d3cc;margin-top:.6rem}
+/* footer */
+footer{background:#11302f;color:#cfe6e1;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h3{color:#fff;font-size:.98rem;letter-spacing:.06em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a:hover,footer a:focus-visible{color:#ffd79a;text-decoration:underline}
+footer p{color:#a9d3cc;font-size:.9rem}
+.legal{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fbcb5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast & backtotop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#17211f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  transition:.3s;z-index:200;box-shadow:0 8px 26px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:120
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav{width:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.6rem
+  }
+  .nav.open ul{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .btn{width:100%;text-align:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>靖品精品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#collection">精品合集</a></li>
+        <li><a href="#quality">品控标准</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow" style="color:#ffd79a">JINGPIN · SELECTED GOODS</span>
+          <h1>靖品精品：<span>严选好物</span>把品质生活做成日常</h1>
+          <p>靖品精品是一家以"一件一检、批次溯源"为核心的精品零售品牌。我们从家居、数码、服饰、食品四大方向持续筛选，只把通过多轮实测与供应商复核的单品放进靖品精品严选商城。你看到的每一件商品，都附有可查的品控记录与明确的售后承诺。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#collection">浏览精品合集</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>2,100+</strong><span>在售精选单品</span></div>
+            <div class="stat"><strong>98.6%</strong><span>用户好评与复购</span></div>
+            <div class="stat"><strong>36道</strong><span>入库品控检查项</span></div>
+            <div class="stat"><strong>48小时</strong><span>全国仓配响应</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="本周精选速览">
+          <h3 style="color:#fff;margin-bottom:.8rem">本周靖品精品榜单</h3>
+          <ul>
+            <li><span class="badge-num">01</span><span><b>云栖恒温焖烧杯</b> · 八小时锁温，通勤早餐的稳定解法</span></li>
+            <li><span class="badge-num">02</span><span><b>素墨真丝混纺衬衫</b> · 抗皱易打理，四季皆可搭</span></li>
+            <li><span class="badge-num">03</span><span><b>汀兰静音加湿器</b> · 夜间低噪运行，卧室友好</span></li>
+            <li><span class="badge-num">04</span><span><b>山野丛香手冲挂耳</b> · 小批次烘焙，风味清晰</span></li>
+            <li><span class="badge-num">05</span><span><b>实木黄铜台灯</b> · 暖光无频闪，久看不累</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collection</span>
+        <h2>靖品精品严选商城 · 四大品类合集</h2>
+        <p>靖品精品把选品标准拆成"材质、工艺、实测、售后"四道关卡。你可以用下方搜索框和分类标签快速筛选，也可以直接点击卡片上的收藏与点赞，把心动的单品记进自己的清单。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索靖品精品商品</label>
+          <input id="searchInput" type="search" placeholder="搜索：保温杯、真丝、加湿器、挂耳…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="品类筛选">
+          <button class="tag" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="tag" data-filter="home" aria-pressed="false" type="button">家居生活</button>
+          <button class="tag" data-filter="digital" aria-pressed="false" type="button">数码配件</button>
+          <button class="tag" data-filter="wear" aria-pressed="false" type="button">服饰穿搭</button>
+          <button class="tag" data-filter="food" aria-pressed="false" type="button">食品饮品</button>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-cat="home" data-name="云栖恒温焖烧杯 家居生活">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="靖品精品云栖恒温焖烧杯，通勤早餐保温容器" loading="lazy"></div>
+          <div class="card-body">
+            <h3>云栖恒温焖烧杯</h3>
+            <p>316不锈钢内胆，双层真空结构，八小时保温在六十五度以上。宽口设计便于清洗，适合办公室与通勤携带。</p>
+            <div class="card-meta">
+              <span class="price">¥168<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>128</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear" data-name="素墨真丝混纺衬衫 服饰穿搭">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=70" alt="靖品精品素墨真丝混纺衬衫，抗皱可机洗的浅色衬衫" loading="lazy"></div>
+          <div class="card-body">
+            <h3>素墨真丝混纺衬衫</h3>
+            <p>桑蚕丝与精梳棉混纺，垂顺不闷，抗皱处理减少打理成本。版型留有余量，通勤与出行都能穿。</p>
+            <div class="card-meta">
+              <span class="price">¥399<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>86</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="汀兰静音加湿器 家居生活">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=800&q=70" alt="靖品精品汀兰静音加湿器，卧室低噪运行" loading="lazy"></div>
+          <div class="card-body">
+            <h3>汀兰静音加湿器</h3>
+            <p>每小时220毫升雾量，运行噪音低于28分贝，顶部上水免拆卸。水箱无死角，缺水自动断电。</p>
+            <div class="card-meta">
+              <span class="price">¥259<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>204</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-name="山野丛香手冲挂耳 食品饮品">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=70" alt="靖品精品山野丛香手冲挂耳咖啡，小批次烘焙风味" loading="lazy"></div>
+          <div class="card-body">
+            <h3>山野丛香手冲挂耳</h3>
+            <p>云南与埃塞俄比亚拼配，浅中烘焙保留柑橘与坚果调性。独立充氮包装，开封即冲，办公室随时可得。</p>
+            <div class="card-meta">
+              <span class="price">¥79<small> /10袋</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>317</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital" data-name="澄光护眼阅读灯 数码配件">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="靖品精品澄光护眼阅读灯，无频闪暖光桌面灯" loading="lazy"></div>
+          <div class="card-body">
+            <h3>澄光护眼阅读灯</h3>
+            <p>国AA级照度，无频闪无蓝光危害，五档色温可调。折叠灯臂与磁吸底座，桌面占地小。</p>
+            <div class="card-meta">
+              <span class="price">¥329<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>142</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital" data-name="行简氮化镓充电套装 数码配件">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=70" alt="靖品精品行简氮化镓充电套装，多设备快充头" loading="lazy"></div>
+          <div class="card-body">
+            <h3>行简氮化镓充电套装</h3>
+            <p>65W三路输出，笔记本、手机、耳机可同时供电。折叠插脚与编织线缆，出差只带一件就够。</p>
+            <div class="card-meta">
+              <span class="price">¥199<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>171</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear" data-name="沐风轻量通勤鞋 服饰穿搭">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=70" alt="靖品精品沐风轻量通勤鞋，透气鞋面日常步行" loading="lazy"></div>
+          <div class="card-body">
+            <h3>沐风轻量通勤鞋</h3>
+            <p>单只约240克，回弹中底与防滑大底兼顾久站与远行。鞋面透气网布，四季都能搭。</p>
+            <div class="card-meta">
+              <span class="price">¥459<small> 起</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>96</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-name="北岭慢熬燕麦坚果 食品饮品">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=800&q=70" alt="靖品精品北岭慢熬燕麦坚果，低温烘焙早餐谷物" loading="lazy"></div>
+          <div class="card-body">
+            <h3>北岭慢熬燕麦坚果</h3>
+            <p>进口燕麦配原味坚果与果干，低温二次烘焙不额外加油。配料表全程公开，早餐三分钟搞定。</p>
+            <div class="card-meta">
+              <span class="price">¥59<small> /450g</small></span>
+              <span class="actions">
+                <button class="mini js-like" type="button" aria-pressed="false">♥ <span>233</span></button>
+                <button class="mini js-fav" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的靖品精品商品，试试搜索"保温""真丝""挂耳"等关键词。</p>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quality Control</span>
+        <h2>靖品精品的品控标准：把看不见的部分讲清楚</h2>
+        <p>精品不等于高价，而是每一个细节都能被说明。靖品精品把品控拆成四条可验证的线：材料来源、工艺执行、实测数据与售后兑现。每条线都有负责岗位与留痕记录，用户可随时追溯。</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="ico" aria-hidden="true">材</div>
+          <h3>材料来源可查</h3>
+          <p>家居与服饰类单品要求提供面料成分检测与产地批次，食品饮品则附第三方农残与菌落检测报告，报告编号随包裹同步公示。</p>
+        </div>
+        <div class="pillar">
+          <div class="ico" aria-hidden="true">工</div>
+          <h3>工艺执行留痕</h3>
+          <p>关键工序设置影像留档，缝制线迹密度、涂层厚度、焊接拉力等指标逐批抽检，不达标批次直接退库，不做降级销售。</p>
+        </div>
+        <div class="pillar">
+          <div class="ico" aria-hidden="true">测</div>
+          <h3>真实场景实测</h3>
+          <p>每款靖品精品上架前由体验官完成七至十五天实地使用，覆盖通勤、差旅、厨房、卧室等场景，输出可读的使用记录。</p>
+        </div>
+        <div class="pillar">
+          <div class="ico" aria-hidden="true">售</div>
+          <h3>售后兑现到位</h3>
+          <p>支持七天无理由退货与运费险，数码类享一年上门保修，食品类破损包赔。客服在工作时段内平均回复时间不超过三分钟。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2.2rem">从选品到上架的五个步骤</h3>
+      <div class="steps">
+        <div class="step">
+          <h3>需求归档</h3>
+          <p>根据用户回访与复购数据，梳理真实痛点并形成品类需求清单，避免为了上新而上新。</p>
+        </div>
+        <div class="step">
+          <h3>工厂初访</h3>
+          <p>实地走访生产端，核查产线设备、洁净条件与员工操作规范，形成初次评估报告。</p>
+        </div>
+        <div class="step">
+          <h3>样品盲测</h3>
+          <p>同场景下与市面常见款对比，记录手感、噪音、耗材与维修难度，形成量化评分。</p>
+        </div>
+        <div class="step">
+          <h3>批次复核</h3>
+          <p>大货到仓按比例开箱抽检，重点复核色差、尺寸公差与配件完整性，异常即整批退回。</p>
+        </div>
+        <div class="step">
+          <h3>上架追踪</h3>
+          <p>上架后持续收集评价与退货原因，连续两期不达标的单品会主动下架并公示原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="alt">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Our Story</span>
+          <h2>靖品精品的来处：从一间样品室开始</h2>
+          <p>品牌起步于一间不足三十平方米的样品室。最初的团队成员来自零售门店、检测机构与设计工作室，他们共同的不满是：同类商品价差巨大，却很难判断多花的钱究竟买到了什么。于是靖品精品决定，把每一笔溢价对应的改进都写出来——用更厚的面料、更稳的结构、更长的保修，换取用户愿意重复购买的理由。</p>
+          <p>今天，靖品精品已经沉淀出一套可复制的选品方法：先做减法，把长期不产生复购的品类清出清单；再做加法，把用户反馈里出现频率最高的细节问题逐一修掉。我们不追求单品数量，而是让每件商品都能回答三个问题——为什么值得、和同类差在哪、坏了我来负责。</p>
+          <blockquote class="quote">"精选不是把贵的东西放在一起，而是把经得起复用的东西留下来。"</blockquote>
+          <p style="margin-top:1rem">2026年，靖品精品在四大品类之外新增生活耗材线，把补充装、替换滤芯与保养工具纳入体系，让一次购买变成长期使用。这也是我们理解的精品零售：不增加使用负担，只降低选择成本。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="靖品精品门店样品室与陈列区实景" loading="lazy">
+          <p style="margin-top:.8rem;font-size:.86rem">靖品精品样品室：每一款上架商品都会在这里完成至少三轮对比测试。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于靖品精品的常见问题</h2>
+        <p>以下问题来自靖品精品用户回访与客服工单统计，答案会随服务政策调整同步更新。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>靖品精品的商品为什么比一般渠道贵一些？</summary>
+          <p>价格差异主要来自材料规格、检测成本与售后投入。靖品精品在面料克重、结构件厚度、防护等级上通常高于同价位常见款，并且承担第三方检测与更长保修期的费用。页面中会标注具体升级点，方便你判断这部分价差是否值得。</p>
+        </details>
+        <details>
+          <summary>如何确认我买到的商品是靖品精品正品？</summary>
+          <p>每件商品外包装附有批次标签，扫码可查看该批次的入库抽检记录、检测报告编号与生产日期。自行转手的商品不支持正品随附服务，建议通过靖品精品官方渠道购买。</p>
+        </details>
+        <details>
+          <summary>退换货流程大概需要多久？</summary>
+          <p>签收后七天内可申请无理由退货。仓储收到并完成外观核验后，退款一般在两个工作日内原路退回。数码类商品在保修期内出现非人为故障，可预约上门检测或寄修，邮费由品牌承担。</p>
+        </details>
+        <details>
+          <summary>靖品精品是否支持企业采购与礼品定制？</summary>
+          <p>支持。家居、数码、食品三条线均可提供批量采购与礼盒组合，起订量为五十件。企业客户可申请专属选品顾问，按预算区间与使用场景给出组合建议。</p>
+        </details>
+        <details>
+          <summary>食品饮品类的保质期与储存建议？</summary>
+          <p>食品饮品以短保与常温两类别处置。短保类标注明确到期日，建议到货后冷藏并在七天内食用；常温烘培类如手冲挂耳与燕麦坚果，开封后请密封避光保存，并在三十天内用完风味更佳。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅靖品精品上新与品控公示</h2>
+          <p>每周一次邮件或短信，只包含新品上架、批次抽检结果与限时活动，不发与靖品精品无关的内容，可随时一键退订。</p>
+        </div>
+        <div>
+          <form id="subscribeForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="请输入常用邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="cta-note">我们尊重隐私，不会向第三方提供你的联系方式。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h2>联系我们</h2>
+          <p>无论是对某款靖品精品单品有疑问，还是希望推荐更适合你的选择，都可以通过以下方式联系。工作时段 9:30–21:00，节假日同样有人值守。</p>
+          <ul style="list-style:none;padding:0;display:grid;gap:.6rem;font-size:.95rem">
+            <li><strong>客服热线：</strong>400-820-0000（转 2 号线）</li>
+            <li><strong>服务邮箱：</strong>service@jingpin-select.example</li>
+            <li><strong>体验展厅：</strong>城市中心区澄云路 18 号 3 层（需预约到访）</li>
+            <li><strong>企业采购：</strong>biz@jingpin-select.example</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem">
+            <button class="btn btn-primary" type="button" id="copyLink">复制页面链接</button>
+            <button class="btn" type="button" id="submitEntry" style="border:1px solid var(--line);background:#fff;color:var(--brand-2)">我要推荐一款精品</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="靖品精品体验展厅的会谈与陈列空间" loading="lazy">
+          <p style="margin-top:.8rem;font-size:.86rem">体验展厅支持现场试用手感与对比测试，需提前一个工作日预约。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>靖品精品</h3>
+        <p>专注严选的精品零售品牌，以一件一检与批次溯源为基础，把家居、数码、服饰与食品中的好物带到日常。靖品精品相信，稳定的品质比短暂的折扣更值得被坚持。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#collection">精品合集</a></li>
+          <li><a href="#quality">品控标准</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与采购</a></li>
+          <li><a href="#quality">检测与溯源</a></li>
+          <li><a href="#collection">退换货政策</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li>公众号：靖品精品</li>
+          <li>视频号：靖品精品严选</li>
+          <li>小红书：靖品精品好物</li>
+          <li>更新日期：2026/12/3</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 靖品精品 · 保留所有权利</span>
+      <span>隐私政策 · 服务条款 · 品控公示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"靖品精品",
+      "description":"专注严选的精品零售品牌，覆盖家居生活、数码配件、服饰穿搭与食品饮品四大品类。",
+      "url":"https://www.jingpin-select.example/",
+      "logo":"https://www.jingpin-select.example/logo.png",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"400-820-0000",
+        "contactType":"customer service",
+        "email":"service@jingpin-select.example",
+        "availableLanguage":["zh-CN"]
+      }
+    },
+    {
+      "@type":"WebSite",
+      "name":"靖品精品",
+      "url":"https://www.jingpin-select.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.jingpin-select.example/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"靖品精品的商品为什么比一般渠道贵一些？","acceptedAnswer":{"@type":"Answer","text":"价格差异来自材料规格、检测成本与售后投入，页面会标注具体升级点。"}},
+        {"@type":"Question","name":"如何确认买到的商品是靖品精品正品？","acceptedAnswer":{"@type":"Answer","text":"每件商品附有批次标签，扫码可查看入库抽检记录与检测报告编号。"}},
+        {"@type":"Question","name":"退换货流程大概需要多久？","acceptedAnswer":{"@type":"Answer","text":"签收后七天内可申请无理由退货，仓储核验后两个工作日内原路退款。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- 搜索 + 分类筛选 ---------- */
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var name = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    if(kw && shown > 0){ toast('找到 ' + shown + ' 款与“' + searchInput.value.trim() + '”相关的靖品精品'); }
+    if(kw && shown === 0){ toast('未找到匹配商品，请换个关键词试试'); }
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(this.value.trim() === '') applyFilter();
+  });
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      currentFilter = tag.dataset.filter;
+      tags.forEach(function(t){ t.setAttribute('aria-pressed', t === tag ? 'true' : 'false'); });
+      applyFilter();
+      toast('已切换到：' + tag.textContent);
+    });
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        span.textContent = String(Math.max(0, num - 1));
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        span.textContent = String(num + 1);
+        toast('已为这款靖品精品点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.js-fav');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏清单');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        toast('分享链接：' + url);
+      });
+    } else {
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 投稿入口弹窗 ---------- */
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    var name = window.prompt('请填写你推荐的精品名称（例如：折叠收纳箱）');
+    if(name === null) return;
+    name = name.trim();
+    if(!name){ toast('名称不能为空，请重新填写'); return; }
+    var reason = window.prompt('简单说说推荐理由，我们会安排体验官评估', '材质扎实，售后响应快');
+    if(reason === null) return;
+    toast('已收到推荐：' + name + '，感谢你的参与');
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    var val = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      toast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    toast('订阅成功，靖品精品上新会第一时间通知你');
+    email.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
